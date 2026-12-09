@@ -1,9 +1,9 @@
 {
-  "version": "2.4.2",
-  "notes": "pkaaaaa!!!",
-  "zip": "TraderX_update_2.4.2.zip",
-  "sha256": "0966584f20f2af91d1ca1fdaca5d0188140371775bc068ae02e9e9ddc806d61a",
-  "size": 411186,
+  "version": "2.4.7",
+  "notes": "New Update",
+  "zip": "TraderX_update_2.4.7.zip",
+  "sha256": "104c25f783a5a9c3982ab573abc8c8c1da7d602e2bf3d1f1be6440b67b9450d2",
+  "size": 425431,
   "files": 66,
-  "published": "2026-12-08 03:23"
+  "published": "2026-12-09 10:49"
 }
