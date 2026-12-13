@@ -1,9 +1,9 @@
 {
-  "version": "2.5.0",
-  "notes": "FAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-  "zip": "TraderX_update_2.5.0.zip",
-  "sha256": "30dd248d84140e6b9942aaa99c1ae656f61335c67776a252e874d39ccbe71e65",
-  "size": 452458,
+  "version": "2.5.1",
+  "notes": "FAAAAAAAAAAAAAAAAAA",
+  "zip": "TraderX_update_2.5.1.zip",
+  "sha256": "693ac5898091bc4c823745d80f3b297b06febe5bd21fb01474484d3544cd986e",
+  "size": 453071,
   "files": 68,
-  "published": "2026-12-14 02:01"
+  "published": "2026-12-14 02:24"
 }
